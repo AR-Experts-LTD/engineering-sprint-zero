@@ -1,6 +1,6 @@
 # Sprint Zero submission
 
-Complete this file on your branch before the deadline. Keep it short: the detail belongs in your pull requests.
+Complete this file and commit it to `main` in your repository before the deadline. Keep it short: the detail belongs in your pull requests.
 
 ## Pull requests
 
