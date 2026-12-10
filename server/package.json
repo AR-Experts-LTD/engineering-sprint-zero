@@ -1,0 +1,26 @@
+{
+  "name": "@sprint-zero/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "prisma generate",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "tsx prisma/seed.ts",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/index.js ../client/dist",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "express": "5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "22.20.1",
+    "prisma": "6.19.3",
+    "tsx": "4.22.2",
+    "typescript": "5.9.3"
+  }
+}

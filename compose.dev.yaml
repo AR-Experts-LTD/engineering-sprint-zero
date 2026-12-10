@@ -1,0 +1,5 @@
+# Use with compose.yaml when running Node on the host.
+services:
+  db:
+    ports:
+      - "127.0.0.1:${DESK_DB_PORT:-55432}:5432"
