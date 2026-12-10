@@ -1,31 +1,48 @@
 # Taking part in Sprint Zero
 
-You’re joining the team that maintains ServiceDesk, a fictional internal support desk. You have **24 hours from the start time in your invitation** to submit your work. We recommend **about four hours of active effort**. Choose any number of issues. One change that you understand and can demonstrate is a complete submission.
+You’re joining the team that maintains ServiceDesk, a fictional internal support desk. You have **24 hours from the start time in your invitation** to submit. We recommend **about four hours of active work**.
 
-## Start in your private repository
+Choose any number of issues. One well-tested issue that you can explain and demonstrate is a complete submission. We assess the quality of your investigation, decisions and verification.
 
-Use the private candidate repository and starting revision supplied in your invitation. If you were sent a template and revision instead, create a private copy from that revision. Give the named reviewers access. Your branches, issues, pull requests and submission evidence belong in that private repository.
+## 1. Start in your private repository
 
-Follow the [README](README.md) to run the seeded app. Try a workflow as an employee and then as an agent. Pick something you think is worth improving and record why. You can use the supplied issue list, open an issue of your own, or narrow a larger issue to a slice you can finish. If the backlog lives in the template repository, reference its issue URL from your private PR.
+Your invitation names a private repository and its starting commit. Do all your work there.
 
-## Make a change a reviewer can follow
+A repository generated from a GitHub template starts its own history, so its commit IDs differ from this public template. Use the starting commit named in your invitation, not a commit from the public repository.
 
-Work on a branch from the supplied baseline. Capture the original behaviour, decide what success looks like, and make a focused change. Check the result through the relevant user journey and run appropriate tests. Record the commands and outcomes, including any checks you could not run. For a design issue, show how you tested your assumptions.
+Follow the [README](README.md) to run the seeded app. Try a workflow as an employee and then as an agent.
 
-Open one or more pull requests targeting the main branch **of your private candidate repository**. Link the issue or explain your own proposal. Include the decisions you made, how reviewers can verify the work, and what you would do next. Leave the PRs available for review.
+## 2. Choose your scope
 
-## Using AI
+Pick an issue from the [public issue backlog](https://github.com/AR-Experts-LTD/engineering-sprint-zero/issues), narrow a larger issue to a useful slice, or propose an improvement of your own. Note what you observed and why the scope is worth your time.
 
-AI assistance is encouraged. Use the tools available to you, including free tools. You own the submitted change and should be able to explain, modify and debug it.
+## 3. Make a change a reviewer can follow
 
-If you use AI, include **sanitised, relevant interaction logs** with your private submission. A short excerpt showing a decision, the assistant’s suggestion and your verification is more useful than an entire unrelated session. Mark redactions. Remove secrets, tokens, identifying paths, private URLs, personal information and unrelated conversations before sharing. Use only the fictional assessment data. If you work without AI, say so in your PR and describe one decision you checked independently.
+Create a branch from your private repository’s `main`. Capture the original behaviour, decide what success looks like, and make a focused change. Check the result through the relevant user journey and run the appropriate tests. Record the commands and their outcomes, including any check you couldn’t run.
 
-## Submit by the deadline
+Open your pull request against `main` **in your private repository**. Link the public issue URL, or describe your own proposal. In the PR, explain:
 
-Send the reviewer your private repository link and the following through the channel specified in your invitation.
+- what you observed
+- why you chose that scope
+- one approach you considered and why you did or didn’t take it
+- how you checked the result
 
-- Links to the PRs you want reviewed.
-- A **short demonstration video** showing the original problem, your change and one check. For a design submission, walk through the design and one failure scenario. A few minutes is enough.
-- A private link or file path to the relevant sanitised AI logs, or acknowledge that you worked without AI.
+A few sentences are enough for a small fix. For a design issue, walk through one trade-off and one failure scenario.
 
-Confirm that the named reviewers can open your repository, video and evidence. Review discussion happens at the follow-up interview. You can stop when you submit.
+## 4. Using AI
+
+AI assistance is encouraged and optional. You own the submitted change and should be able to explain, modify and debug it.
+
+If you use AI, add a short, relevant excerpt to `submission/ai-log.md` on your private branch and link it in your PR. Show one suggestion you accepted, changed or rejected, and how you checked it. Mark redactions. Remove secrets, tokens, personal information, identifying paths and unrelated conversation. Use only the fictional assessment data.
+
+If you work without AI, a brief note in your PR about one decision you verified yourself is enough.
+
+## 5. Submit by the deadline
+
+Reply to your invitation email with:
+
+- your private repository link
+- links to the PRs you want reviewed
+- a short demo video your reviewer can open, showing the original behaviour, your change and one check. For a design issue, walk through the proposal and one failure scenario. A few minutes is enough.
+
+Make sure your named reviewer can open the repository, PRs and video. Leave the PRs open for review. Review discussion happens at the follow-up interview. You can stop once you’ve submitted.
