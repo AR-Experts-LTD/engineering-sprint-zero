@@ -1,21 +1,22 @@
-<!-- Sprint Zero accepts any number of issues. Use your private candidate repository, submit within your 24-hour window and aim for about four hours of active effort. AI assistance is encouraged. See CONTRIBUTING.md for the submission guide. -->
+<!-- Open this PR against main in your private repository. A few sentences per section are enough for a single issue. See CONTRIBUTING.md. -->
 
-## Issue and scope
+## Issue and impact
 
-Link the issue or describe the opportunity. Who does it affect, and why did you choose this scope?
+Public issue URL, or your own proposal. Who is affected, and what did you observe?
 
-## Change and decisions
+## Decision
 
-Describe the new behaviour or design. Explain one trade-off you made and any follow-up you left open.
+One meaningful decision or trade-off, including an approach you considered.
 
-## How to verify
+## Evidence
 
-Give the starting role or fixture, steps, expected result and your observed result. Include test commands and outcomes. Identify any checks you could not run.
+Before and after: what you saw, and how a reviewer can reproduce it.
 
-## AI and independent verification
+## Checks
 
-Link to sanitised, relevant AI interaction logs in the private submission if you used AI. Describe a suggestion you checked, adapted or rejected. If you worked without AI, briefly describe one decision you verified yourself.
+Commands or steps you ran and their results. Note any check you couldn’t run.
 
-## Demo and review
+## Links
 
-Link to the short demo here or in the final private submission. Point the reviewer to the part of the change where feedback would help most.
+- Demo:
+- AI excerpt (`submission/ai-log.md`), or a note on one decision you verified without AI:

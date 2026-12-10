@@ -2,7 +2,13 @@
 
 An associate developer assessment set inside Spruce, a fictional organisation. Employees report IT problems, support agents take ownership of tickets, and administrators manage the team. You’re joining an existing project with a working baseline and a backlog of engineering and product issues.
 
-**You have 24 hours from the start time in your invitation. Aim for about four hours of active work.** Choose any number of issues, narrow one to a useful slice, or raise your own. AI assistance is encouraged. Submit PRs to your private candidate repository with a short demo and any relevant, sanitised AI interaction logs. See [CONTRIBUTING.md](CONTRIBUTING.md) for the submission workflow.
+## What we expect
+
+**You have 24 hours from the start time in your invitation to submit. We recommend about four hours of active work.**
+
+Choose any number of issues. One well-tested issue that you can explain and demonstrate is a complete submission. You can also narrow a larger issue to a useful slice or propose an improvement of your own. Start from the [public issue backlog](https://github.com/AR-Experts-LTD/engineering-sprint-zero/issues).
+
+We assess the quality of your investigation, decisions and verification, not the number of issues you close. AI assistance is encouraged and optional. Work in the private repository named in your invitation and open your PRs there. [CONTRIBUTING.md](CONTRIBUTING.md) describes the path from invitation to submission.
 
 ## Run the desk
 
@@ -12,7 +18,11 @@ From the repository root, with Docker and Docker Compose v2 or later running:
 docker compose up --build -d --wait
 ```
 
-Open **[ServiceDesk on your computer](http://127.0.0.1:4100)**. The first build downloads the official images and npm packages. Startup applies the Prisma migrations and seeds six fictional users, twenty tickets and four comments. Subsequent starts preserve changes in a named PostgreSQL volume. The app listens on loopback and the database is internal to Compose.
+Open **[ServiceDesk on your computer](http://127.0.0.1:4100)**.
+
+> **Port 4100 already in use?** Run `DESK_PORT=4110 docker compose up --build -d --wait` and open port 4110 instead.
+>
+> **First run:** Docker downloads the Node.js and PostgreSQL images and the npm packages. This can take a while on a slow connection. Later builds reuse them. Startup applies the Prisma migrations and seeds six fictional users, twenty tickets and four comments. Subsequent starts preserve changes in a named PostgreSQL volume. The app listens on loopback and the database is internal to Compose.
 
 ```sh
 docker compose ps                    # Both services should be healthy
@@ -21,7 +31,7 @@ docker compose exec app npm test     # Frontend components, backend unit and HTT
 docker compose down                 # Stop the desk and retain your data
 ```
 
-If port 4100 is occupied, set `DESK_PORT=4110` before the `docker compose up` command and open port 4110. After changing code, run `docker compose up --build -d --wait` again or use the live development setup below.
+After changing code, run `docker compose up --build -d --wait` again or use the live development setup below.
 
 ## Try a ticket from both sides
 
