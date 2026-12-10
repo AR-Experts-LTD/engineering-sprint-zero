@@ -1,4 +1,4 @@
-<!-- Open this PR against main in your private repository. A few sentences per section are enough for a single issue. See CONTRIBUTING.md. -->
+<!-- Open this PR from your branch into main in your own private repository. A few sentences per section are enough for a single issue. See CONTRIBUTING.md. -->
 
 ## Issue and impact
 
@@ -18,5 +18,7 @@ Commands or steps you ran and their results. Note any check you couldn’t run.
 
 ## Links
 
-- Demo:
+- Demo video:
 - AI excerpt (`submission/ai-log.md`), or a note on one decision you verified without AI:
+
+Also list this PR in `submission/SUBMISSION.md`.
