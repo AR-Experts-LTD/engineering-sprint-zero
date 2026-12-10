@@ -8,7 +8,7 @@ An associate developer assessment set inside Spruce, a fictional organisation. E
 
 Choose any number of issues. One well-tested issue that you can explain and demonstrate is a complete submission. You can also narrow a larger issue to a useful slice or propose an improvement of your own. Start from the [public issue backlog](https://github.com/AR-Experts-LTD/engineering-sprint-zero/issues).
 
-We assess the quality of your investigation, decisions and verification, not the number of issues you close. AI assistance is encouraged and optional. Work in the private repository named in your invitation and open your PRs there. [CONTRIBUTING.md](CONTRIBUTING.md) describes the path from invitation to submission.
+We assess the quality of your investigation, decisions and verification, not the number of issues you close. AI assistance is encouraged and optional. Clone this repository, push it to a new **private** repository on your own GitHub account, and add your reviewer as a collaborator. Everything you submit lives in that repository: your pull requests, `submission/SUBMISSION.md` and any AI excerpt. [CONTRIBUTING.md](CONTRIBUTING.md) describes the path from invitation to submission.
 
 ## Run the desk
 
@@ -22,7 +22,9 @@ Open **[ServiceDesk on your computer](http://127.0.0.1:4100)**.
 
 > **Port 4100 already in use?** Run `DESK_PORT=4110 docker compose up --build -d --wait` and open port 4110 instead.
 >
-> **First run:** Docker downloads the Node.js and PostgreSQL images and the npm packages. This can take a while on a slow connection. Later builds reuse them. Startup applies the Prisma migrations and seeds six fictional users, twenty tickets and four comments. Subsequent starts preserve changes in a named PostgreSQL volume. The app listens on loopback and the database is internal to Compose.
+> **First run:** Docker downloads the Node.js and PostgreSQL images and the npm packages. This can take a while on a slow connection. Later builds reuse them.
+
+Startup applies the Prisma migrations and seeds six fictional users, twenty tickets and four comments. Subsequent starts preserve changes in a named PostgreSQL volume. The app listens on loopback and the database is internal to Compose.
 
 ```sh
 docker compose ps                    # Both services should be healthy
@@ -83,5 +85,6 @@ To serve the built app directly from Node, stop the development servers, keep th
 | `server/prisma/` | PostgreSQL schema, versioned migrations and repeatable demo seed. |
 | `server/test/` and `client/src/workspace.test.tsx` | API integration, password and rendered UI tests. |
 | `.github/` | PR template and baseline CI workflow. |
+| `submission/` | Your submission summary. Complete `SUBMISSION.md` and, if you used AI, add `ai-log.md`. |
 
 `GET /api/health` checks database connectivity. The access roles and ticket data live on the server. All people, tickets and comments in the seed are fictional.
