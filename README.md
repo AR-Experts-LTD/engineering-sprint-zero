@@ -6,9 +6,9 @@ An associate developer assessment set inside Spruce, a fictional organisation. E
 
 **You have 24 hours from the start time in your invitation to submit. We recommend about four hours of active work.**
 
-Choose any number of issues. One well-tested issue that you can explain and demonstrate is a complete submission. You can also narrow a larger issue to a useful slice or propose an improvement of your own. Start from the [public issue backlog](https://github.com/AR-Experts-LTD/engineering-sprint-zero/issues).
+Choose as many issues as you think you can do well in that time. One to three well-chosen changes that you can explain and demonstrate are a complete submission. You can also narrow a larger issue to a useful slice or propose an improvement of your own. Start from the [public issue backlog](https://github.com/AR-Experts-LTD/engineering-sprint-zero/issues).
 
-We assess the quality of your investigation, decisions and verification, not the number of issues you close. AI assistance is encouraged and optional. Clone this repository, push it to a new **private** repository on your own GitHub account, and add your reviewer as a collaborator. Everything you submit lives in that repository: your pull requests, `submission/SUBMISSION.md` and any AI excerpt. [CONTRIBUTING.md](CONTRIBUTING.md) describes the path from invitation to submission.
+We assess the quality of your investigation, decisions and verification, not the number of issues you close. AI assistance is encouraged and optional. Clone this repository, push it to a new **private** repository on your own GitHub account, and add your reviewer as a collaborator. Everything you submit lives in that repository: your pull requests, plus `submission/SUBMISSION.md` and any AI excerpt on your `main` branch. [CONTRIBUTING.md](CONTRIBUTING.md) describes the path from invitation to submission.
 
 ## Run the desk
 
@@ -85,6 +85,6 @@ To serve the built app directly from Node, stop the development servers, keep th
 | `server/prisma/` | PostgreSQL schema, versioned migrations and repeatable demo seed. |
 | `server/test/` and `client/src/workspace.test.tsx` | API integration, password and rendered UI tests. |
 | `.github/` | PR template and baseline CI workflow. |
-| `submission/` | Your submission summary. Complete `SUBMISSION.md` and, if you used AI, add `ai-log.md`. |
+| `submission/` | Your submission summary. Commit `SUBMISSION.md` and, if you used AI, `ai-log.md` to `main` in your repository. |
 
 `GET /api/health` checks database connectivity. The access roles and ticket data live on the server. All people, tickets and comments in the seed are fictional.

@@ -2,7 +2,7 @@
 
 You’re joining the team that maintains ServiceDesk, a fictional internal support desk. You have **24 hours from the start time in your invitation** to submit. We recommend **about four hours of active work**.
 
-Choose any number of issues. One well-tested issue that you can explain and demonstrate is a complete submission. We assess the quality of your investigation, decisions and verification.
+Choose as many issues as you think you can do well in that time. One to three well-chosen changes that you can explain and demonstrate are a complete submission. We assess the quality of your investigation, decisions and verification.
 
 ## 1. Set up your private repository
 
@@ -46,7 +46,7 @@ A few sentences are enough for a small fix. For a design issue, walk through one
 
 AI assistance is encouraged and optional. You own the submitted change and should be able to explain, modify and debug it.
 
-If you use AI, add a short, relevant excerpt to `submission/ai-log.md` on your branch. Show one suggestion you accepted, changed or rejected, and how you checked it. Mark redactions. Remove secrets, tokens, personal information, identifying paths and unrelated conversation. Use only the fictional assessment data.
+If you use AI, add a short, relevant excerpt to `submission/ai-log.md` and commit it to `main` in your repository. Show one suggestion you accepted, changed or rejected, and how you checked it. Mark redactions. Remove secrets, tokens, personal information, identifying paths and unrelated conversation. Use only the fictional assessment data.
 
 If you work without AI, say so in `submission/SUBMISSION.md` and briefly describe one decision you verified yourself.
 
@@ -54,7 +54,7 @@ If you work without AI, say so in `submission/SUBMISSION.md` and briefly describ
 
 All deliverables live in your repository. Before the deadline:
 
-1. Complete [`submission/SUBMISSION.md`](submission/SUBMISSION.md) on your branch. It lists your PRs, your demo video link and your AI excerpt or no-AI note.
+1. Complete [`submission/SUBMISSION.md`](submission/SUBMISSION.md) and commit it, with any `submission/ai-log.md`, directly to `main` in your repository. Keep these files out of your change branches so each PR shows only its change. `SUBMISSION.md` lists your PRs, your demo video link and your AI excerpt or no-AI note.
 2. Record a short demo video showing the original behaviour, your change and one check. For a design issue, walk through the proposal and one failure scenario. A few minutes is enough. Host it anywhere your reviewer can open without requesting access, and put the link in `SUBMISSION.md`.
 3. Push your branches and leave your PRs open.
 4. Reply to your invitation email with your repository URL.
